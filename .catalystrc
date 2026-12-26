@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "59555000000013122",
+      "name": "EducationEx",
+      "domain": {
+        "id": "50044563703",
+        "name": "educationex-60080684875.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60080684875",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

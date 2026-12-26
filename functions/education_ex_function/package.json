@@ -1,0 +1,9 @@
+{
+	"name": "education_ex_function",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "240923.cs@rmkec.ac.in",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}
